@@ -1,0 +1,39 @@
+[
+    {
+        "category": "Frontend",
+        "items": [
+            "React",
+            "TypeScript",
+            "Tailwind CSS",
+            "Pico CSS",
+            "Redux"
+        ]
+    },
+    {
+        "category": "Backend",
+        "items": [
+            "Express JS",
+            "Hono JS",
+            "Adonis JS",
+            "flask"
+        ]
+    },
+    {
+        "category": "Databases",
+        "items": [
+            "MySQL",
+            "PostgreSQL",
+            "MongoDB",
+            "Redis"
+        ]
+    },
+    {
+        "category": "Tools & More",
+        "items": [
+            "API REST",
+            "SaaS Development",
+            "Git",
+            "UI Libraries"
+        ]
+    }
+]
